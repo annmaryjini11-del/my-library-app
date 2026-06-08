@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Library</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+       <h2 onclick="toggleStats()" style="cursor:pointer;">
+         Library Statistics (⮟)
+       </h2>
+       <div id="stats" style="display:none;"></div>
+
+
+        <input
+           type="text"
+           id="searchBox"
+           placeholder="🔍︎ Search "
+           oninput="displayBooks()">
+
+
+        <h1>My Personal Library📚</h1>
+        <input
+        type="text"
+        id="bookTitle"
+        placeholder="Enter book title">
+
+        <input 
+        type="text"
+        id="bookAuthor"
+        placeholder="Author">
+
+        <select id="bookStatus">
+            <option>Want to Read</option>
+            <option>Reading</option>
+            <option>Finished</option>
+        </select>
+
+        <select id="bookRating">
+            <option value="1">1/5</option>
+            <option value="2">2/5</option>
+            <option value="3">3/5</option>
+            <option value="4">4/5</option>
+             <option value="5" selected>5/5</option>
+       </select>
+
+       <textarea
+            id="bookNotes"
+            placeholder="Your notes about this book"
+            rows="4"
+            cols="40">
+       </textarea>
+
+       <input
+          type="text"
+          id="bookCover"
+          placeholder="Book cover image URL (optional)">
+
+        <button onclick="addBook()">
+            Add Book
+        </button>
+
+
+       <h2>Want To Read</h2>
+       <ul id="wantList"></ul>
+       <div class="shelf"></div>
+
+       <h2>Reading</h2>
+       <ul id="readingList"></ul>
+       <div class="shelf"></div>
+       
+       <h2>Finished</h2>
+       <ul id="finishedList"></ul>
+
+
+        <script src="script.js"></script>
+    </body>
+</html>

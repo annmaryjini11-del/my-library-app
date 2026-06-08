@@ -1,0 +1,154 @@
+body {
+    font-family: Georgia, serif;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+
+    background-image: url("https://img.freepik.com/free-photo/anime-style-cozy-home-interior-with-furnishings_23-2151176468.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: #3b2f2a;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-top: 35px;
+    border-bottom: 1px solid #d6c2ad;
+    padding-bottom: 5px;
+    color: #6b4f3a;
+}
+
+input,
+select,
+textarea,
+button {
+
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+    border: 1px solid #cdbba7;
+}
+
+button {
+    margin: 5px 5px 0 0;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid #cdbba7;
+    background: #f3e7d3;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e8d5b7;
+}
+
+li {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+#stats {
+
+    background-color: #fffaf3;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    margin-bottom: 20px;
+}
+
+#wantList, #readingList, #finishedList {
+    padding-left: 0;
+}
+
+.book-title {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.book-author {
+    font-style: italic;
+    color: #3d342a;
+    margin-bottom: 5px;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(255, 248, 240, 0.55);
+    z-index: -1;
+}
+
+h1, h2 {
+    color: #2b1b11;
+}
+
+body {
+    color: #332822;
+}
+
+li:hover {
+    transform: translateY(-2px);
+    transition: 0.2s ease;
+}
+
+.shelf {
+    height: 18px;
+    margin: 25px 0;
+
+    background: linear-gradient(
+        to right,
+        #8b5a2b,
+        #a06b3c,
+        #8b5a2b
+    );
+
+    border-radius: 6px;
+
+    box-shadow:
+        inset 0 2px 3px rgba(255,255,255,0.2),
+        inset 0 -2px 3px rgba(0,0,0,0.2),
+        0 3px 6px rgba(0,0,0,0.15);
+}
+
+.shelf::after {
+    content: "";
+    display: block;
+    height: 2px;
+    background: rgba(0,0,0,0.15);
+}
+
+.book-cover {
+    width: 60px;
+    height: 90px;
+    object-fit: cover;
+
+    border-radius: 6px;
+    margin-bottom: 10px;
+
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.btn-container {
+    margin-top: 10px;
+    display: flex;
+    gap: 8px;
+}
+
+.btn-container button {
+    flex: 1;
+}
+
